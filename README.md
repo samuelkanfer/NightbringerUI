@@ -13,6 +13,7 @@ Addons for World of Warcraft on the Forever client (Interface 16001).
 | **TalentGuide** | Shows the next talent to take, from a talentsforever.com link. `/talentguide` | Nothing |
 | **MySetup** | Carries one character's setup to your others. `/mysetup` | Nothing |
 | **LevelingBisPrices** | Auction prices in Forever Leveling BiS | Forever Leveling BiS, and Auctionator or Crafter's Journal |
+| **LevelingBisSurvival** | For damage specs: picks gear with enough Stamina to survive, by simulating fights. Choose Damage, Balanced or Safe. Also counts the enchants on your gear. The library is in the zip | Forever Leveling BiS |
 
 - **EllesmereUI isn't required.** Without it, these windows use the game's own background and gold. Features that change EllesmereUI's, ZulUI's or RestedXP's frames stay off without that addon, and the settings window says why.
 - **Tests** run in a simulator of the game. Playing without EllesmereUI hasn't been tried in the game itself yet.
