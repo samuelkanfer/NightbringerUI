@@ -8,7 +8,7 @@ Addons for World of Warcraft on the Forever client (Interface 16001).
 
 | Zip | What it is | Needs |
 |---|---|---|
-| **NightbringerUI** | The library and its five parts: windows, frames, map, guide, chat. `/nightbringer` opens the settings, with a switch for each feature | Nothing |
+| **NightbringerUI** | The library and its five parts: windows, frames, map, guide, chat. `/nightbringer` opens the settings, with a switch for each feature. After other addons update, a window says which of these to test | Nothing |
 | **AuctionHall** | A cleaner auction house: buying, shopping lists, selling advice and your auctions. The library is in the zip | Nothing. Price history comes from Auctionator |
 | **TalentGuide** | Shows the next talent to take, from a talentsforever.com link. `/talentguide` | Nothing |
 | **MySetup** | Carries one character's setup to your others. `/mysetup` | Nothing |
